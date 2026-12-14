@@ -14,10 +14,22 @@ navbar_entries:
   - title: Impressum
     url: impressum
 
-# project_entries:
-#   - title: Project 1
-#     url: overview-post
-#     desc: This is an example project, configured in _data/home.yml
+project_entries:
+  
+  - title: Orca bathymetry challenge
+    url: https://github.com/nbbl/orca-bathymetry-challenge/
+    desc: Transforming bathymetric surveys into depth contour lines
+    highlight: 2026
+  
+  - title: NRF52 radio
+    url: https://github.com/nbbl/nrf52-radio-rs
+    desc: BLE and other radio experiments using Rust on nrF52840
+    highlight: 2026
+
+  - title: Zarr rechunking
+    url: https://github.com/nbbl/zarr-rechunking
+    desc: My first Rust project, changing chunk sizes of Zarr arrays
+    highlight: 2023
 
 #   - title: Project 2
 #     url: overview-post

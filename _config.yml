@@ -35,8 +35,11 @@ theme_config:
   date_format: "%Y-%m-%d" # customize how date is formatted
   show_description: false # show description
   show_navbar: true # show horizontal navbar
+  show_projects: true # show projects as cards, add in _data/home.yml
   show_footer: true
   show_copyright: true # show copyright notice in footer
+  home:
+    title_projects: Recent Projects
 
 plugins:
   - jekyll-sitemap
