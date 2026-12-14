@@ -19,6 +19,7 @@
 # in the templates via {{ site.myvariable }}.
 
 title: Johannes Sauer
+author: Johannes Sauer
 description: >- # this means to ignore newlines until "baseurl:"
   My biography and software engineering portfolio 
 baseurl: "" # the subpath of your site, e.g. /blog
@@ -32,8 +33,13 @@ theme_config:
   appearance: "auto" # can be "light", "dark" or "auto"
   appearance_toggle: true # if appearance can be switched by user
   date_format: "%Y-%m-%d" # customize how date is formatted
-  show_description: true # show blog description
+  show_description: false # show description
   show_navbar: true # show horizontal navbar
+  show_footer: true
+  show_copyright: true # show copyright notice in footer
+
+plugins:
+  - jekyll-sitemap
 
 # Exclude from processing.
 # The following items will not be processed, by default.
