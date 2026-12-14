@@ -1,12 +1,18 @@
 navbar_entries:
-  - title: about
-    url: about
-  
-  - title: github
-    url: https://github.com/nbbl
+  - title: About 
+    url: /
 
-  # - title: blog
-    # url: blog
+  - title: GitHub
+    url: https://github.com/nbbl
+    
+  - title: LinkedIn
+    url: https://linkedin.com/in/jtsauer
+    
+  - title: Contact
+    url: mailto:contact.respect248@passmail.net
+    
+  - title: Impressum
+    url: impressum
 
 # project_entries:
 #   - title: Project 1
@@ -52,22 +58,6 @@ navbar_entries:
 #   - title: Humangous
 #     url: https://www.humangous.co
 #     desc: The better people know you, the better they collaborate
-
-# footer_entries:
-#   - title: abhinav's homepage
-#     url: https://www.abhinav.co
-
-#   - title: twitter
-#     url: https://twitter.com/abhinav
-
-#   - title: github
-#     url: https://github.com/abhinavs
-
-#   - title: feed
-#     url: feed.xml
-
-#   - title: llms.txt
-#     url: llms.txt
 
 # misc_entries:
 #   - title: this is an example vertical list

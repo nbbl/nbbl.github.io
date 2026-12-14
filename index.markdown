@@ -4,12 +4,16 @@
 
 layout: home
 ---
-Enim aspernatur autem ut. Enim illum doloremque ut fuga nihil ratione impedit facilis. Voluptatibus voluptates sit omnis ut dolores. Recusandae et fugit voluptates temporibus est quis temporibus molestiae.
 
-Nisi quas quia dolores. Quidem nihil vel placeat velit facere nulla ipsa dolorem. Necessitatibus consequatur voluptas ut quia labore provident voluptas amet. Itaque ipsam modi ad culpa maxime.
+Hello, I am Johannes. I am a software engineer living in Berlin, Germany.
+I have more than ten years of professional experience, mainly in the following domains:
 
-Natus provident et assumenda consequatur consequatur vitae dolorem. Aut unde et tempora minima nobis debitis ut. Et enim aut fugit veniam sed recusandae.
+- Geospatial data and remote sensing
+- Robotics and autonomous systems
+- Satellite Mission Planning 
+- Computer Vision
+- Distributed Systems
 
-Est sequi fugit nostrum asperiores culpa molestiae. Neque harum dolores et hic aspernatur repellendus voluptas et. Blanditiis ipsa qui cumque. Commodi voluptates praesentium ut saepe.
+Currently I work on the mission planning system for earth observation satellites at [constellr](https://constellr.com).
 
-Aut reprehenderit quas ipsam vitae ducimus quas excepturi. Possimus placeat ut aut eveniet vel. Eum voluptatem voluptatem odit rem non dolorem.
+
